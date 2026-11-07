@@ -571,7 +571,7 @@
 						<key>color</key>
 						<string>0.700000|0.700000|0.700000</string>
 						<key>font</key>
-						<string>Menlo-Italic::14.0</string>
+						<string>Menlo-Regular::14.0</string>
 					</dict>
 					<key>background</key>
 					<dict>
@@ -585,14 +585,14 @@
 						<key>color</key>
 						<string>1.000000|0.000000|0.000000</string>
 						<key>font</key>
-						<string>Menlo-Italic::14.0</string>
+						<string>Menlo-Regular::14.0</string>
 					</dict>
 					<key>executableCode</key>
 					<dict>
 						<key>color</key>
 						<string>1.000000|1.000000|1.000000</string>
 						<key>font</key>
-						<string>Menlo-Italic::14.0</string>
+						<string>Menlo-Regular::14.0</string>
 					</dict>
 					<key>key</key>
 					<dict>
@@ -613,7 +613,7 @@
 						<key>color</key>
 						<string>0.589786|0.767791|0.999091</string>
 						<key>font</key>
-						<string>Menlo-Italic::14.0</string>
+						<string>Menlo-Regular::14.0</string>
 					</dict>
 					<key>path</key>
 					<dict>
@@ -634,7 +634,7 @@
 						<key>color</key>
 						<string>0.997655|0.882916|0.443044</string>
 						<key>font</key>
-						<string>Menlo-Italic::14.0</string>
+						<string>Menlo-Regular::14.0</string>
 					</dict>
 					<key>selection-background</key>
 					<dict>
@@ -655,21 +655,21 @@
 						<key>color</key>
 						<string>0.668288|1.000000|0.433854</string>
 						<key>font</key>
-						<string>Menlo-Italic::14.0</string>
+						<string>Menlo-Regular::14.0</string>
 					</dict>
 					<key>uuid</key>
 					<dict>
 						<key>color</key>
 						<string>0.400000|0.400000|0.400000</string>
 						<key>font</key>
-						<string>Menlo-Italic::14.0</string>
+						<string>Menlo-Regular::14.0</string>
 					</dict>
 					<key>version</key>
 					<dict>
 						<key>color</key>
 						<string>0.848609|0.555776|0.191952</string>
 						<key>font</key>
-						<string>Menlo-Italic::14.0</string>
+						<string>Menlo-Regular::14.0</string>
 					</dict>
 				</dict>
 				<key>identifier</key>
@@ -737,7 +737,7 @@
 						<key>color</key>
 						<string>0.157741|0.157741|0.157741</string>
 						<key>font</key>
-						<string>Menlo-Regular::14.0</string>
+						<string>Menlo-Italic::14.0</string>
 					</dict>
 					<key>lineNumber</key>
 					<dict>
@@ -758,7 +758,7 @@
 						<key>color</key>
 						<string>0.595377|0.057079|0.998607</string>
 						<key>font</key>
-						<string>Menlo-Regular::14.0</string>
+						<string>Menlo-Italic::14.0</string>
 					</dict>
 					<key>plaintext</key>
 					<dict>
